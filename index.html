@@ -30,7 +30,7 @@
     <br>
 
     <label>
-        <input type="checkbox"> Confirm account details
+        <input type="checkbox" id="checkbox"> Stay logged in on this device
     </label>
 
         <br>
@@ -44,16 +44,24 @@
     function check(){
         var username = document.getElementById("username").value;
         var password = document.getElementById("password").value;
+        var checkbox = document.getElementById("checkbox").checked;
 
-        if(username === "" || password === ""){
+
+        if(username === "" || password === "" ){
 
             alert("It is not the correct username/password");return
 
         }
 
-        if(username === "BestBuddy" && password === "BestBuddy108"){
+        if(username === "BestBuddy" && password === "BestBuddy108" && checkbox === true){
 
-            alert("You have now logged into your account");return
+            alert("Your account will stay logged in on this device");return
+
+            }
+
+        if(username === "BestBuddy" && password === "BestBuddy108" && checkbox === false){
+
+            alert("Your account will stay logged out on this device");return
 
             }
             
